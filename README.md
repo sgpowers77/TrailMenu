@@ -4,6 +4,8 @@ A browsable catalog of Southwest Peaks and Trails, the trails in and around Doñ
 
 Each trail keeps the drive time, vehicle access, fee, time on trail, and notes, plus its photos. The Whaling list is its own page. Difficulty uses the deck’s four marks: green circle, blue square, white diamond, and doubled diamond.
 
+The catalog page opens with a map of every trailhead in the current filter. A pin uses the trail’s lowest mark, with a white stroke. Selecting it opens the same drive, vehicle, fee, and time facts as the trail card. Layers, location, and full screen sit at the bottom right. Map tiles are Esri’s, so the page needs a network connection to draw the ground.
+
 ## Run locally
 
 ```bash

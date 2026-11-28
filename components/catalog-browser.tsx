@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { AreaPager } from "@/components/area-pager";
+import { TrailMap } from "@/components/trail-map";
 import { AreaSection } from "@/components/area-section";
 import { DetailFilters } from "@/components/detail-filters";
 import { Mark } from "@/components/marks";
@@ -121,6 +122,8 @@ export function CatalogBrowser() {
       ) : (
         <p className="mt-8 text-lg">No trails in the deck match.</p>
       )}
+
+      <TrailMap areas={filtered} />
 
       {filtered.map((area) => (
         <AreaSection key={area.slug} area={area} />
