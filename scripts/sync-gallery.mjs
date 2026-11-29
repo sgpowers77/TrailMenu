@@ -44,10 +44,25 @@ function coverScore(img) {
   return score;
 }
 
+function isChosenCover(file) {
+  return /(?:^|\/)cover\//i.test(String(file).replaceAll("\\", "/"));
+}
+
 function sortImages(images) {
   const sorted = [...images].sort((a, b) =>
     a.file.localeCompare(b.file, "en", { numeric: true, sensitivity: "base" }),
   );
+  const covers = sorted.filter((img) => isChosenCover(img.file));
+  if (covers.length) {
+    const cover = covers[0];
+    const coverBase = baseName(cover.file).toLowerCase();
+    const extraCovers = covers.slice(1).filter((img) => baseName(img.file).toLowerCase() !== coverBase);
+    const rest = sorted.filter((img) => {
+      if (img === cover || isChosenCover(img.file)) return false;
+      return baseName(img.file).toLowerCase() !== coverBase;
+    });
+    return [cover, ...extraCovers, ...rest];
+  }
   const ranked = [...images].sort((a, b) => coverScore(b) - coverScore(a));
   const best = coverScore(ranked[0]);
   let candidates = ranked.filter((img) => best - coverScore(img) < 0.6);
@@ -79,25 +94,51 @@ function relFor(slug, file) {
   return file.startsWith(prefix) ? file.slice(prefix.length) : file;
 }
 
+function routeCover(file) {
+  const normalized = String(file).replaceAll("\\", "/");
+  if (/^ruby-mine\/southern-comfort\/cover\//i.test(normalized)) return "southern-comfort-wall";
+  return null;
+}
+
+function publicRel(slug, file) {
+  const normalized = String(file).replaceAll("\\", "/");
+  if (routeCover(normalized) === slug) {
+    const coverDir = path.posix.basename(path.posix.dirname(normalized));
+    return `${coverDir}/${path.posix.basename(normalized)}`;
+  }
+  return relFor(slug, normalized);
+}
+
 const raw = fs.readFileSync(catalogPath, "utf8");
 const newline = raw.includes("\r\n") ? "\r\n" : "\n";
 const catalog = JSON.parse(raw);
 const copies = [];
 const updated = [];
 const skipped = [];
+const routed = new Map();
+for (const images of byFolder.values()) {
+  for (const img of images) {
+    const target = routeCover(img.file);
+    if (!target) continue;
+    const list = routed.get(target) ?? [];
+    list.push(img);
+    routed.set(target, list);
+  }
+}
 
 for (const area of catalog.areas) {
   let areaCover = null;
   for (const trail of area.trails) {
     const folder = folderForSlug[trail.slug] ?? trail.slug;
-    const images = byFolder.get(folder);
-    if (!images?.length) {
+    const own = (byFolder.get(folder) ?? []).filter((img) => !routeCover(img.file));
+    const images = [...own, ...(routed.get(trail.slug) ?? [])];
+    if (!images.length) {
       skipped.push(trail.slug);
       continue;
     }
     const ordered = sortImages(images);
     trail.slides = ordered.map((img) => {
-      const rel = relFor(trail.slug, img.file);
+      const rel = publicRel(trail.slug, img.file);
       const src = `/photos/${trail.slug}/${rel}`;
       copies.push({
         from: path.join(webRoot, ...img.file.split("/")),

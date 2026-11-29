@@ -77,11 +77,11 @@
       "slides": [
         {
           "slide": 3,
-          "src": "/photos/a-mountain/hardsideHill.webp",
+          "src": "/photos/a-mountain/Cover/IMG_8847.webp",
           "alt": "TORTUGAS MTN. “A MOUNTAIN”",
           "caption": null,
           "width": 3840,
-          "height": 2880
+          "height": 2560
         }
       ],
       "trails": [
@@ -113,6 +113,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 29,
+              "src": "/photos/a-mountain/Cover/IMG_8847.webp",
+              "alt": "“A” MOUNTAIN",
+              "caption": null,
+              "width": 3840,
+              "height": 2560
+            },
             {
               "slide": 4,
               "src": "/photos/a-mountain/hardsideHill.webp",
@@ -314,14 +322,6 @@
               "height": 2560
             },
             {
-              "slide": 29,
-              "src": "/photos/a-mountain/IMG_8847.webp",
-              "alt": "“A” MOUNTAIN",
-              "caption": null,
-              "width": 3840,
-              "height": 2560
-            },
-            {
               "slide": 30,
               "src": "/photos/a-mountain/IMG_9138.webp",
               "alt": "“A” MOUNTAIN",
@@ -411,11 +411,11 @@
       "slides": [
         {
           "slide": 39,
-          "src": "/photos/dripping-springs/IMG_9209.webp",
+          "src": "/photos/dripping-springs/cover/20250120_110141.webp",
           "alt": "ORGAN MOUNTAINS WEST DESERT PEAKS NAT’L MONUMENT",
           "caption": null,
-          "width": 3840,
-          "height": 2560
+          "width": 2880,
+          "height": 3840
         }
       ],
       "trails": [
@@ -443,6 +443,14 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 42,
+              "src": "/photos/dripping-springs/cover/20250120_110141.webp",
+              "alt": "DRIPPING SPRINGS",
+              "caption": null,
+              "width": 2880,
+              "height": 3840
+            },
+            {
               "slide": 40,
               "src": "/photos/dripping-springs/IMG_9209.webp",
               "alt": "DRIPPING SPRINGS",
@@ -453,14 +461,6 @@
             {
               "slide": 41,
               "src": "/photos/dripping-springs/20250120_104705.webp",
-              "alt": "DRIPPING SPRINGS",
-              "caption": null,
-              "width": 2880,
-              "height": 3840
-            },
-            {
-              "slide": 42,
-              "src": "/photos/dripping-springs/20250120_110141.webp",
               "alt": "DRIPPING SPRINGS",
               "caption": null,
               "width": 2880,
@@ -628,6 +628,14 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 74,
+              "src": "/photos/fillmore-canyon/cover/20260328_112922.webp",
+              "alt": "FILLMORE CANYON",
+              "caption": null,
+              "width": 2880,
+              "height": 3840
+            },
+            {
               "slide": 56,
               "src": "/photos/fillmore-canyon/20260214_110835.webp",
               "alt": "FILLMORE CANYON",
@@ -766,14 +774,6 @@
             {
               "slide": 73,
               "src": "/photos/fillmore-canyon/20260214_110831.webp",
-              "alt": "FILLMORE CANYON",
-              "caption": null,
-              "width": 2880,
-              "height": 3840
-            },
-            {
-              "slide": 74,
-              "src": "/photos/fillmore-canyon/20260328_112922.webp",
               "alt": "FILLMORE CANYON",
               "caption": null,
               "width": 2880,
@@ -1429,6 +1429,14 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 586,
+              "src": "/photos/southern-comfort-wall/cover/20261012_105555.webp",
+              "alt": "SOUTHERN COMFORT WALL",
+              "caption": null,
+              "width": 1774,
+              "height": 3840
+            },
+            {
               "slide": 140,
               "src": "/photos/southern-comfort-wall/IMG_9048.webp",
               "alt": "SOUTHERN COMFORT WALL",
@@ -1461,11 +1469,11 @@
       "slides": [
         {
           "slide": 142,
-          "src": "/photos/soledad/20260514_120224.webp",
+          "src": "/photos/soledad/cover/20260514_115416.webp",
           "alt": "ORGAN MOUNTAINS WEST BAR CANYON",
           "caption": null,
-          "width": 3840,
-          "height": 2880
+          "width": 2880,
+          "height": 3840
         }
       ],
       "trails": [
@@ -1494,6 +1502,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 156,
+              "src": "/photos/soledad/cover/20260514_115416.webp",
+              "alt": "“SOLEDAD”",
+              "caption": null,
+              "width": 2880,
+              "height": 3840
+            },
             {
               "slide": 143,
               "src": "/photos/soledad/20260514_120224.webp",
@@ -1599,14 +1615,6 @@
               "height": 3840
             },
             {
-              "slide": 156,
-              "src": "/photos/soledad/20260514_115416.webp",
-              "alt": "“SOLEDAD”",
-              "caption": null,
-              "width": 2880,
-              "height": 3840
-            },
-            {
               "slide": 157,
               "src": "/photos/soledad/20260514_115856.webp",
               "alt": "“SOLEDAD”",
@@ -1639,7 +1647,7 @@
       "slides": [
         {
           "slide": 159,
-          "src": "/photos/bar-mountain/bar.webp",
+          "src": "/photos/bar-mountain/cover/IMG_8147.webp",
           "alt": "BAR CANYON BAR MOUNTAIN",
           "caption": null,
           "width": 3840,
@@ -1669,6 +1677,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 583,
+              "src": "/photos/bar-mountain/cover/IMG_8147.webp",
+              "alt": "BAR MOUNTAIN",
+              "caption": null,
+              "width": 3840,
+              "height": 2560
+            },
             {
               "slide": 160,
               "src": "/photos/bar-mountain/bar.webp",
@@ -2115,11 +2131,11 @@
       "slides": [
         {
           "slide": 206,
-          "src": "/photos/baylor-pass-west/20250528_194336.webp",
+          "src": "/photos/baylor-pass-west/Cover/IMG_0685.webp",
           "alt": "BAYLOR CANYON BAYLOR PASS",
           "caption": null,
           "width": 3840,
-          "height": 2880
+          "height": 2560
         }
       ],
       "trails": [
@@ -2148,6 +2164,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 224,
+              "src": "/photos/baylor-pass-west/Cover/IMG_0685.webp",
+              "alt": "BAYLOR PASS WEST",
+              "caption": null,
+              "width": 3840,
+              "height": 2560
+            },
             {
               "slide": 207,
               "src": "/photos/baylor-pass-west/20250528_194336.webp",
@@ -2279,14 +2303,6 @@
             {
               "slide": 223,
               "src": "/photos/baylor-pass-west/IMG_0668.webp",
-              "alt": "BAYLOR PASS WEST",
-              "caption": null,
-              "width": 3840,
-              "height": 2560
-            },
-            {
-              "slide": 224,
-              "src": "/photos/baylor-pass-west/IMG_0685.webp",
               "alt": "BAYLOR PASS WEST",
               "caption": null,
               "width": 3840,
@@ -2523,7 +2539,7 @@
       "slides": [
         {
           "slide": 247,
-          "src": "/photos/pine-tree-trail/20250607_121005.webp",
+          "src": "/photos/pine-tree-trail/cover/20250607_105452.webp",
           "alt": "ORGAN MOUNTAINS EAST AGUIRRE SPRINGS",
           "caption": null,
           "width": 3840,
@@ -2556,6 +2572,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 585,
+              "src": "/photos/pine-tree-trail/cover/20250607_105452.webp",
+              "alt": "PINE TREE TRAIL",
+              "caption": null,
+              "width": 3840,
+              "height": 2880
+            },
             {
               "slide": 248,
               "src": "/photos/pine-tree-trail/20250607_121005.webp",
@@ -2725,11 +2749,11 @@
       "slides": [
         {
           "slide": 267,
-          "src": "/photos/picacho-peak/picachoSpot.webp",
+          "src": "/photos/picacho-peak/cover/20260704_081713.webp",
           "alt": "DESERT PEAKS NAT’L MONUMENT “PICACHO PEAK”",
           "caption": null,
           "width": 3840,
-          "height": 2560
+          "height": 1774
         }
       ],
       "trails": [
@@ -2757,6 +2781,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 292,
+              "src": "/photos/picacho-peak/cover/20260704_081713.webp",
+              "alt": "PICACHO PEAK",
+              "caption": null,
+              "width": 3840,
+              "height": 1774
+            },
             {
               "slide": 268,
               "src": "/photos/picacho-peak/picachoSpot.webp",
@@ -2950,14 +2982,6 @@
               "height": 1774
             },
             {
-              "slide": 292,
-              "src": "/photos/picacho-peak/20260704_081713.webp",
-              "alt": "PICACHO PEAK",
-              "caption": null,
-              "width": 3840,
-              "height": 1774
-            },
-            {
               "slide": 293,
               "src": "/photos/picacho-peak/20260704_085749.webp",
               "alt": "PICACHO PEAK",
@@ -3078,11 +3102,11 @@
       "slides": [
         {
           "slide": 306,
-          "src": "/photos/discovery-site/20250913_143051.webp",
+          "src": "/photos/discovery-site/cover/20250913_144631.webp",
           "alt": "ROBLEDO RIDGE PREHISTORIC PATHWAYS",
           "caption": null,
-          "width": 3840,
-          "height": 2880
+          "width": 2880,
+          "height": 3840
         }
       ],
       "trails": [
@@ -3111,6 +3135,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 319,
+              "src": "/photos/discovery-site/cover/20250913_144631.webp",
+              "alt": "DISCOVERY SITE",
+              "caption": null,
+              "width": 2880,
+              "height": 3840
+            },
             {
               "slide": 307,
               "src": "/photos/discovery-site/20250913_143051.webp",
@@ -3208,14 +3240,6 @@
               "height": 3840
             },
             {
-              "slide": 319,
-              "src": "/photos/discovery-site/20250913_144631.webp",
-              "alt": "DISCOVERY SITE",
-              "caption": null,
-              "width": 2880,
-              "height": 3840
-            },
-            {
               "slide": 320,
               "src": "/photos/discovery-site/20250913_150916.webp",
               "alt": "DISCOVERY SITE",
@@ -3306,6 +3330,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 343,
+              "src": "/photos/robledo-ridgeline/cover/IMG_8598.webp",
+              "alt": "ROBLEDO RIDGELINE",
+              "caption": null,
+              "width": 2560,
+              "height": 3840
+            },
             {
               "slide": 328,
               "src": "/photos/robledo-ridgeline/20250913_122123.webp",
@@ -3425,14 +3457,6 @@
               "caption": null,
               "width": 3840,
               "height": 2560
-            },
-            {
-              "slide": 343,
-              "src": "/photos/robledo-ridgeline/IMG_8598.webp",
-              "alt": "ROBLEDO RIDGELINE",
-              "caption": null,
-              "width": 2560,
-              "height": 3840
             }
           ]
         }
@@ -3451,11 +3475,11 @@
       "slides": [
         {
           "slide": 344,
-          "src": "/photos/high-point/donaAnaDusk.webp",
+          "src": "/photos/high-point/cover/20250619_121035.webp",
           "alt": "NORTHERN LAS CRUCES DONA ANA MOUNTAINS",
           "caption": null,
           "width": 3840,
-          "height": 2560
+          "height": 2880
         }
       ],
       "trails": [
@@ -3483,6 +3507,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 350,
+              "src": "/photos/high-point/cover/20250619_121035.webp",
+              "alt": "HIGH POINT",
+              "caption": null,
+              "width": 3840,
+              "height": 2880
+            },
             {
               "slide": 345,
               "src": "/photos/high-point/donaAnaDusk.webp",
@@ -3518,14 +3550,6 @@
             {
               "slide": 349,
               "src": "/photos/high-point/20250619_115034.webp",
-              "alt": "HIGH POINT",
-              "caption": null,
-              "width": 3840,
-              "height": 2880
-            },
-            {
-              "slide": 350,
-              "src": "/photos/high-point/20250619_121035.webp",
               "alt": "HIGH POINT",
               "caption": null,
               "width": 3840,
@@ -3734,6 +3758,14 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 584,
+              "src": "/photos/dona-ana-peak/cover/20261031_093231.webp",
+              "alt": "DONA ANA PEAK",
+              "caption": null,
+              "width": 3840,
+              "height": 1774
+            },
+            {
               "slide": 373,
               "src": "/photos/dona-ana-peak/IMG_9219.webp",
               "alt": "DONA ANA PEAK",
@@ -3798,11 +3830,11 @@
       "slides": [
         {
           "slide": 379,
-          "src": "/photos/arches/20250731_172151.webp",
+          "src": "/photos/arches/Cover/IMG_5807.webp",
           "alt": "NORTHERN LAS CRUCES DONA ANA ARCHES",
           "caption": null,
-          "width": 3840,
-          "height": 2880
+          "width": 2560,
+          "height": 3840
         }
       ],
       "trails": [
@@ -3834,6 +3866,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 422,
+              "src": "/photos/arches/Cover/IMG_5807.webp",
+              "alt": "ARCHES",
+              "caption": null,
+              "width": 2560,
+              "height": 3840
+            },
             {
               "slide": 380,
               "src": "/photos/arches/20250731_172151.webp",
@@ -4171,14 +4211,6 @@
               "height": 2560
             },
             {
-              "slide": 422,
-              "src": "/photos/arches/IMG_5807.webp",
-              "alt": "ARCHES",
-              "caption": null,
-              "width": 2560,
-              "height": 3840
-            },
-            {
               "slide": 423,
               "src": "/photos/arches/IMG_5912.webp",
               "alt": "ARCHES",
@@ -4299,7 +4331,7 @@
       "slides": [
         {
           "slide": 436,
-          "src": "/photos/radio-hill/20250524_094307.webp",
+          "src": "/photos/radio-hill/Cover/20250524_102415.webp",
           "alt": "BALDY // TWIN PEAKS “RADIO HILL”",
           "caption": null,
           "width": 3840,
@@ -4331,6 +4363,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 445,
+              "src": "/photos/radio-hill/Cover/20250524_102415.webp",
+              "alt": "RADIO HILL",
+              "caption": null,
+              "width": 3840,
+              "height": 2880
+            },
             {
               "slide": 437,
               "src": "/photos/radio-hill/20250524_094307.webp",
@@ -4394,14 +4434,6 @@
               "caption": null,
               "width": 2880,
               "height": 3840
-            },
-            {
-              "slide": 445,
-              "src": "/photos/radio-hill/20250524_102415.webp",
-              "alt": "RADIO HILL",
-              "caption": null,
-              "width": 3840,
-              "height": 2880
             },
             {
               "slide": 446,
@@ -4474,11 +4506,11 @@
       "slides": [
         {
           "slide": 453,
-          "src": "/photos/slot-canyon/20251129_125734.webp",
+          "src": "/photos/slot-canyon/cover/20251129_124552.webp",
           "alt": "ROBLEDO MOUNTAIN",
           "caption": null,
-          "width": 3840,
-          "height": 2880
+          "width": 2880,
+          "height": 3840
         }
       ],
       "trails": [
@@ -4509,6 +4541,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 462,
+              "src": "/photos/slot-canyon/cover/20251129_124552.webp",
+              "alt": "SLOT CANYON",
+              "caption": null,
+              "width": 2880,
+              "height": 3840
+            },
             {
               "slide": 454,
               "src": "/photos/slot-canyon/20251129_125734.webp",
@@ -4568,14 +4608,6 @@
             {
               "slide": 461,
               "src": "/photos/slot-canyon/20251129_124459.webp",
-              "alt": "SLOT CANYON",
-              "caption": null,
-              "width": 2880,
-              "height": 3840
-            },
-            {
-              "slide": 462,
-              "src": "/photos/slot-canyon/20251129_124552.webp",
               "alt": "SLOT CANYON",
               "caption": null,
               "width": 2880,
@@ -4702,11 +4734,11 @@
       "slides": [
         {
           "slide": 476,
-          "src": "/photos/frog-mountain/20260117_093645.webp",
+          "src": "/photos/frog-mountain/Cover/IMG_7797.webp",
           "alt": "BISHOP CAP FROG MOUNTAIN",
           "caption": null,
-          "width": 3840,
-          "height": 2880
+          "width": 2560,
+          "height": 3840
         }
       ],
       "trails": [
@@ -4733,6 +4765,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 492,
+              "src": "/photos/frog-mountain/Cover/IMG_7797.webp",
+              "alt": "“FROG MOUNTAIN”",
+              "caption": null,
+              "width": 2560,
+              "height": 3840
+            },
             {
               "slide": 477,
               "src": "/photos/frog-mountain/20260117_093645.webp",
@@ -4854,14 +4894,6 @@
               "height": 2560
             },
             {
-              "slide": 492,
-              "src": "/photos/frog-mountain/IMG_7797.webp",
-              "alt": "“FROG MOUNTAIN”",
-              "caption": null,
-              "width": 2560,
-              "height": 3840
-            },
-            {
               "slide": 493,
               "src": "/photos/frog-mountain/IMG_7801.webp",
               "alt": "“FROG MOUNTAIN”",
@@ -4926,7 +4958,7 @@
       "slides": [
         {
           "slide": 499,
-          "src": "/photos/la-llorona-trail/20260523_100606.webp",
+          "src": "/photos/la-llorona-trail/cover/20260523_100542.webp",
           "alt": "CITY OF LAS CRUCES URBAN TRAILS",
           "caption": null,
           "width": 3840,
@@ -4963,6 +4995,14 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 502,
+              "src": "/photos/la-llorona-trail/cover/20260523_100542.webp",
+              "alt": "La Llorona Trail",
+              "caption": null,
+              "width": 3840,
+              "height": 2880
+            },
+            {
               "slide": 500,
               "src": "/photos/la-llorona-trail/20260523_100606.webp",
               "alt": "La Llorona Trail",
@@ -4977,14 +5017,6 @@
               "caption": null,
               "width": 2880,
               "height": 3840
-            },
-            {
-              "slide": 502,
-              "src": "/photos/la-llorona-trail/20260523_100542.webp",
-              "alt": "La Llorona Trail",
-              "caption": null,
-              "width": 3840,
-              "height": 2880
             },
             {
               "slide": 503,
@@ -5033,6 +5065,14 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 508,
+              "src": "/photos/outfall-channel-trail/cover/20260523_092348.webp",
+              "alt": "OUTFALL CHANNEL TRAIL",
+              "caption": null,
+              "width": 3840,
+              "height": 2880
+            },
+            {
               "slide": 505,
               "src": "/photos/outfall-channel-trail/IMG_9731.webp",
               "alt": "OUTFALL CHANNEL TRAIL",
@@ -5055,14 +5095,6 @@
               "caption": null,
               "width": 2880,
               "height": 3840
-            },
-            {
-              "slide": 508,
-              "src": "/photos/outfall-channel-trail/20260523_092348.webp",
-              "alt": "OUTFALL CHANNEL TRAIL",
-              "caption": null,
-              "width": 3840,
-              "height": 2880
             },
             {
               "slide": 509,
@@ -5215,7 +5247,7 @@
       "slides": [
         {
           "slide": 515,
-          "src": "/photos/aden-crater/craterCrest.webp",
+          "src": "/photos/aden-crater/Cover/craterSummit.webp",
           "alt": "ADEN LAVA FLOW",
           "caption": null,
           "width": 3840,
@@ -5247,6 +5279,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 522,
+              "src": "/photos/aden-crater/Cover/craterSummit.webp",
+              "alt": "ADEN CRATER — Crater Summit",
+              "caption": "Crater Summit",
+              "width": 3840,
+              "height": 2560
+            },
             {
               "slide": 516,
               "src": "/photos/aden-crater/craterCrest.webp",
@@ -5296,14 +5336,6 @@
               "height": 3840
             },
             {
-              "slide": 522,
-              "src": "/photos/aden-crater/craterSummit.webp",
-              "alt": "ADEN CRATER — Crater Summit",
-              "caption": "Crater Summit",
-              "width": 3840,
-              "height": 2560
-            },
-            {
               "slide": 523,
               "src": "/photos/aden-crater/plainsHills.webp",
               "alt": "ADEN CRATER — Plains Hills",
@@ -5344,11 +5376,11 @@
       "slides": [
         {
           "slide": 526,
-          "src": "/photos/b-36-wreck/IMG_9388.webp",
+          "src": "/photos/b-36-wreck/Cover/20260516_100311.webp",
           "alt": "FRANKLIN MOUNTAINS B-36 WRECK",
           "caption": null,
-          "width": 3840,
-          "height": 2560
+          "width": 2880,
+          "height": 3840
         }
       ],
       "trails": [
@@ -5375,6 +5407,14 @@
           ],
           "callouts": [],
           "slides": [
+            {
+              "slide": 536,
+              "src": "/photos/b-36-wreck/Cover/20260516_100311.webp",
+              "alt": "B-36 Wreck",
+              "caption": null,
+              "width": 2880,
+              "height": 3840
+            },
             {
               "slide": 527,
               "src": "/photos/b-36-wreck/IMG_9388.webp",
@@ -5446,14 +5486,6 @@
               "caption": null,
               "width": 3840,
               "height": 2880
-            },
-            {
-              "slide": 536,
-              "src": "/photos/b-36-wreck/20260516_100311.webp",
-              "alt": "B-36 Wreck",
-              "caption": null,
-              "width": 2880,
-              "height": 3840
             },
             {
               "slide": 537,
@@ -5824,11 +5856,11 @@
       "slides": [
         {
           "slide": 576,
-          "src": "/photos/osha-trail/IMG_7478.webp",
+          "src": "/photos/osha-trail/cover/IMG_7488.webp",
           "alt": "CLOUDCROFT, NM OSHA TRAIL",
           "caption": null,
-          "width": 3840,
-          "height": 2560
+          "width": 2560,
+          "height": 3840
         }
       ],
       "trails": [
@@ -5856,20 +5888,20 @@
           "callouts": [],
           "slides": [
             {
+              "slide": 578,
+              "src": "/photos/osha-trail/cover/IMG_7488.webp",
+              "alt": "OSHA TRAIL",
+              "caption": null,
+              "width": 2560,
+              "height": 3840
+            },
+            {
               "slide": 577,
               "src": "/photos/osha-trail/IMG_7478.webp",
               "alt": "OSHA TRAIL",
               "caption": null,
               "width": 3840,
               "height": 2560
-            },
-            {
-              "slide": 578,
-              "src": "/photos/osha-trail/IMG_7488.webp",
-              "alt": "OSHA TRAIL",
-              "caption": null,
-              "width": 2560,
-              "height": 3840
             }
           ]
         },
