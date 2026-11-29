@@ -13,7 +13,7 @@ export default function HomePage() {
         Trails of the Southwest in and around Doña Ana county.
       </p>
 
-      <div className="mt-16">
+      <div className="mt-6">
         <CatalogBrowser />
       </div>
     </main>

@@ -126,7 +126,7 @@ export function CatalogBrowser() {
       <TrailMap areas={filtered} />
 
       {filtered.map((area) => (
-        <AreaSection key={area.slug} area={area} />
+        <AreaSection key={area.slug} area={area} cover="thumbnail" />
       ))}
     </div>
   );

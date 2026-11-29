@@ -10,7 +10,13 @@ import {
   type Area,
 } from "@/lib/catalog";
 
-export function AreaSection({ area }: { area: Area }) {
+export function AreaSection({
+  area,
+  cover = "feature",
+}: {
+  area: Area;
+  cover?: "feature" | "thumbnail";
+}) {
   const heading = areaHeading(area);
   const hero = area.slides[0];
   const onlyTrail = area.trails.length === 1 ? area.trails[0] : null;
@@ -21,7 +27,13 @@ export function AreaSection({ area }: { area: Area }) {
       : null;
   return (
     <section id={area.slug} className="scroll-mt-24 border-t border-white/15 py-12">
-      <div className="grid items-end gap-6 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+      <div
+        className={
+          cover === "thumbnail"
+            ? "grid items-end gap-6 sm:grid-cols-[220px_minmax(0,1fr)]"
+            : "grid items-end gap-6 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]"
+        }
+      >
         {hero ? (
           <CoverPhoto slide={hero} />
         ) : (
